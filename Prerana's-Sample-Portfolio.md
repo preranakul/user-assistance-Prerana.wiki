@@ -18,6 +18,6 @@ Link to blockchain
 https://youtu.be/SSo_EIwHSd4
 <div align="left">
 <a href = "https://youtu.be/SSo_EIwHSd4">
-<img src= "https://youtu.be/SSo_EIwHSd4/0.jpg">
+<img src= "https://img.youtube.com/vi/SSo_EIwHSd4/hqdefault.jpg" style="width:100%;">
 </a>
 </div>
