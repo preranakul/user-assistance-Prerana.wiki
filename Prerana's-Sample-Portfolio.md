@@ -9,7 +9,7 @@ ent 1
 
 some text
 
-#How To Use Calculator
+# How To Use Calculator
 Calculator is a device you can use to do simple operations like addition, subtraction, division and multiplication with just few clicks.
 1. On your Mobile press the middle button. You will see all the apps installed on the mobile phone.
 2. Find icon that looks like calculator.
